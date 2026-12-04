@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+chrome-profile/
+leads.db
+*.csv
+*.log
+.DS_Store
